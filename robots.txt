@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://third-exit.vercel.app/sitemap.xml

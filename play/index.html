@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Third Exit: Driving Test UK</title>
+<meta name="description" content="Free 3D UK driving game for learners. Practise roundabouts, junctions, traffic lights, crossings, bay and parallel parking, learn UK road signs and take a mock driving test.">
+<link rel="canonical" href="https://third-exit.vercel.app/play/">
+<meta name="author" content="Md Naeem Ahmed Opu">
+<meta name="theme-color" content="#00663f">
+<meta property="og:title" content="Third Exit: Driving Test UK">
+<meta property="og:description" content="Drive a right-hand-drive car through UK streets with real rules, signs and a mock test.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23fff' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23d0121b' d='M9 5h6v17h9v5H9z'/%3E%3C/svg%3E">
+
+  <script type="module" crossorigin src="./assets/index-9hLrZBoR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C4GNidgG.css">
+</head>
+<body>
+<canvas id="gl" aria-label="Driving view"></canvas>
+<div id="hud" hidden>
+  <div id="nav"><canvas id="arrow" width="120" height="120"></canvas><div><b id="navd"></b><span id="navt"></span></div></div>
+  <div id="tr"><button id="pause" aria-label="Pause">II</button><button id="cam">View</button><button id="faults" aria-label="Show my faults"></button><canvas id="limit" width="128" height="128"></canvas><div id="spd"><b>0</b><i>mph</i><u><s id="rev"></s></u></div></div>
+  <div id="feed" aria-live="polite"></div><div id="cap" role="status"></div><div id="stop" hidden><span>STOP</span></div>
+  <div id="sw" hidden></div>
+  <div id="eyes"><button data-k="q">Left</button><button data-k="w2">Mirror</button><button data-k="e">Right</button></div>
+  <div id="spot"><canvas width="96" height="96"></canvas><span></span></div>
+  <div id="arrows"><button data-a="-1" aria-label="Steer left"><svg viewBox="0 0 40 40"><path d="M30 4V36L6 20Z"/></svg></button><button data-a="1" aria-label="Steer right"><svg viewBox="0 0 40 40"><path d="M10 4V36L34 20Z"/></svg></button></div>
+  <div id="wheel"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="none" stroke="#0c0d0e" stroke-width="24"/><circle cx="100" cy="100" r="92" fill="none" stroke="#4d5257" stroke-width="2"/><circle cx="100" cy="100" r="76" fill="none" stroke="#3a3e42" stroke-width="2"/><path d="M22 88Q60 78 74 84L74 118Q56 124 24 122ZM178 88Q140 78 126 84L126 118Q144 124 176 122ZM84 128H116L110 178H90Z" fill="#17191b"/><circle cx="100" cy="102" r="33" fill="#1d2022" stroke="#3a3e42" stroke-width="2"/><path d="M95 6H105V26H95Z" fill="#c9ccce"/></svg></div>
+  <div id="ind"><button data-i="-1" aria-label="Signal left"><svg viewBox="0 0 40 30"><path d="M2 15L18 2V9H38V21H18V28Z"/></svg></button><button data-i="1" aria-label="Signal right"><svg viewBox="0 0 40 30"><path d="M38 15L22 2V9H2V21H22V28Z"/></svg></button></div>
+  <div id="gear"></div>
+  <div id="aux"><button id="horn">Horn</button><button id="swb">Switches</button></div>
+  <div id="clutch" class="pedal"><i></i><span>Clutch</span></div><div id="brake" class="pedal"><i></i><span>Brake</span></div><div id="gas" class="pedal"><i></i><span>Go</span></div>
+</div>
+<main id="home" hidden>
+  <div id="hero">
+    <div class="brand"><div class="L" aria-hidden="true">L</div><h1>Third Exit<small>Driving Test UK</small></h1></div>
+    <p>Learn to drive on UK roads, before you're out there.</p>
+    <button id="cont"><small></small><b></b></button>
+    <div class="hb"><button data-go="test">Mock test</button><button id="free">Free drive</button></div>
+    <div id="prog"><i></i><span></span></div>
+  </div>
+  <nav id="dock"><button data-go="lessons">Lessons</button><button data-go="signs">Road signs</button><button data-go="exam">Exam faults</button><button data-go="smtm">Show me, tell me</button><button data-go="quiz">Theory quiz</button><button data-go="rules">Rules</button><button data-go="opts">Options</button><button data-go="how" class="pt">Controls</button></nav>
+</main>
+<div id="cut"></div>
+<div id="menu" hidden>
+  <div class="top"><button id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4L7 12L15 20"/></svg>Home</button>
+  <nav id="tabs"><button data-t="lessons">Lessons</button><button data-t="test">Mock test</button><button data-t="signs">Road signs</button><button data-t="exam">Exam faults</button><button data-t="smtm">Show me, tell me</button><button data-t="quiz">Theory quiz</button><button data-t="rules">Rules</button><button data-t="opts">Options</button><button data-t="how">Controls</button></nav></div>
+  <section id="page"></section>
+</div>
+<div id="splash"><div class="L" aria-hidden="true">L</div><b>Third Exit</b><em>Driving Test UK</em><span>Getting the car ready</span><div class="road"><i></i></div></div>
+<div id="sheet" hidden></div>
+</body>
+</html>
